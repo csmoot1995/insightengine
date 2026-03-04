@@ -1,0 +1,31 @@
+# Core
+python==3.12.*
+pydantic==2.*
+langgraph>=0.0.20
+unsloth>=0.6.0
+
+torch>=2.1.0
+transformers>=4.38.0
+accelerate
+bitsandbytes
+tqdm
+datasets
+
+# Database
+psycopg2-binary
+pgvector
+
+# Observability
+langsmith
+
+# PDF & OCR
+pdfplumber
+pytesseract
+Pillow
+
+# Misc
+mcp-sdk
+slack_sdk
+email-validator
+faker
+reportlab
